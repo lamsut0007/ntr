@@ -1,7 +1,7 @@
 
 <div align="center">
   <h1>Nutrition Tracker Recipes</h1>
-  <img src= "https://github.com/lamsut0007/Nutrition-Tracker-Recipes/blob/main/assets/logos/app-splash.png" alt="NTR App icon" height="150px">
+  <img src= "https://github.com/lamsut0007/ntr/blob/main/assets/logos/app-splash.png" alt="NTR App icon" height="150px">
 </div>
 
 ## About the Project
